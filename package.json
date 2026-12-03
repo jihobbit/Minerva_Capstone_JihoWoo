@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "Cross-platform AI plugin for structured rubric (HC/LO) feedback on Minerva assignments. Supports Claude Code, Cursor, Codex, and Gemini CLI with multi-agent discipline evaluation and Google Drive integration.",
   "bin": {
-    "minerva-capstone-jihowoo": "./bin/install.js"
+    "minerva-capstone-jihowoo": "bin/install.js"
   },
   "files": [
     "bin/",
@@ -38,7 +38,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/jihobbit/Minerva_Capstone_JihoWoo.git"
+    "url": "git+https://github.com/jihobbit/Minerva_Capstone_JihoWoo.git"
   },
   "homepage": "https://github.com/jihobbit/Minerva_Capstone_JihoWoo#readme"
 }
